@@ -26,8 +26,6 @@ I'm a Computer Science student and an aspiring full-stack developer passionate a
 
 <b>My GitHub Stats</b>
 
-<a href="http://www.github.com/ahmadsafi-988"><img src="https://github-readme-stats.vercel.app/api?username=ahmadsafi-988&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="ahmadsafi-988's GitHub stats" /></a>
-
 <a href="http://www.github.com/ahmadsafi-988"><img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmadsafi-988&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
 
 <a href="https://github.com/ahmadsafi-988" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadsafi-988&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
